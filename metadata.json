@@ -1,0 +1,6 @@
+{
+  "name": "ApexOps – Smart Factory Operations Management System",
+  "description": "Centralized smart factory operations management platform for Apex Auto-Components Pvt. Ltd. featuring real-time inventory tracking, automatic low-stock alerts, CRM, employee attendance, supply chain monitoring, RBAC, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
